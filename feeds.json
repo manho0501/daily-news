@@ -1,0 +1,28 @@
+{
+  "site_url": "https://manho0501.github.io/daily-news",
+  "utc_offset_hours": 7,
+  "per_day": 40,
+  "per_source": 5,
+  "window_hours": 48,
+  "feed_days": 14,
+  "remember_days": 90,
+  "sources": [
+    {"name": "Anthropic", "tag": "AI", "type": "anthropic", "url": "https://www.anthropic.com", "window_hours": 168, "first": true},
+    {"name": "Claude Blog", "tag": "AI", "url": "https://claude.com/resources/articles/rss.xml", "first": true},
+    {"name": "OpenAI", "tag": "AI", "url": "https://openai.com/news/rss.xml"},
+    {"name": "Pragmatic Engineer", "tag": "Dev", "url": "https://newsletter.pragmaticengineer.com/feed"},
+    {"name": "Google DeepMind", "tag": "AI", "url": "https://deepmind.google/blog/rss.xml"},
+    {"name": "Martin Fowler", "tag": "Dev", "url": "https://martinfowler.com/feed.atom"},
+    {"name": "Simon Willison", "tag": "AI", "url": "https://simonwillison.net/atom/everything/"},
+    {"name": "GitHub Blog", "tag": "Dev", "url": "https://github.blog/feed/"},
+    {"name": "Latent Space", "tag": "AI", "url": "https://www.latent.space/feed"},
+    {"name": "InfoQ", "tag": "Dev", "url": "https://feed.infoq.com/"},
+    {"name": "Hugging Face", "tag": "AI", "url": "https://huggingface.co/blog/feed.xml"},
+    {"name": "Stack Overflow Blog", "tag": "Dev", "url": "https://stackoverflow.blog/feed/"},
+    {"name": "Import AI", "tag": "AI", "url": "https://importai.substack.com/feed"},
+    {"name": "Ars Technica AI", "tag": "AI", "url": "https://arstechnica.com/ai/feed/"},
+    {"name": "MIT Technology Review AI", "tag": "AI", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
+    {"name": "Hacker News", "tag": "Dev", "url": "https://hnrss.org/frontpage?points=150", "summary": false},
+    {"name": "Lobsters", "tag": "Dev", "url": "https://lobste.rs/rss", "summary": false}
+  ]
+}

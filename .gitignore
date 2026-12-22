@@ -1,0 +1,4 @@
+public/
+critical.txt
+__pycache__/
+.DS_Store
