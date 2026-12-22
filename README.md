@@ -9,3 +9,5 @@ GitHub Actions runs `build_feed.py` daily at 06:17 Vietnam time and publishes to
 Sources and limits are in `feeds.json`. `sent.json` lists what was already published.
 
 Run it locally with `python3 build_feed.py` and test it with `python3 -m unittest`. It needs only Python 3.9 or newer.
+
+The requirements and design are in [docs/plan.md](docs/plan.md).
