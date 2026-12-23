@@ -1,6 +1,380 @@
 {
  "articles": [
   {
+   "id": "https://anthropic.com/research/oss-scanner-dec-2026",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Anthropic",
+   "tag": "AI",
+   "title": "OSS Scanner: Early results and updates",
+   "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "published": "2026-12-22T00:00:00+00:00",
+   "comments": "",
+   "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts."
+  },
+  {
+   "id": "https://anthropic.com/research/will-claude-discover-dark-matter",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Anthropic",
+   "tag": "AI",
+   "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+   "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+   "published": "2026-12-22T00:00:00+00:00",
+   "comments": "",
+   "summary": "In this guest post, Ben Safdi, a theoretical particle physics professor at UC Berkeley who focuses on understanding the microscopic nature of dark matter, shares how he and his collaborators are using Claude to accelerate the process of discovering dark matter by developing the Cal Axion LC (CAL)…"
+  },
+  {
+   "id": "https://anthropic.com/news/expanding-safeguards-ai-research",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Anthropic",
+   "tag": "AI",
+   "title": "Expanding our safeguards on AI research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "published": "2026-12-18T00:00:00+00:00",
+   "comments": "",
+   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
+  },
+  {
+   "id": "https://anthropic.com/research/progress-on-flashprove",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Anthropic",
+   "tag": "AI",
+   "title": "Progress on FlashProve: New features and improved efficiency",
+   "link": "https://www.anthropic.com/research/progress-on-flashprove",
+   "published": "2026-12-17T00:00:00+00:00",
+   "comments": "",
+   "summary": "FlashProve is our open-source research prototype for proving that an AI provider's replies are consistent with the model it committed to. This release adds a faster prover, longer contexts, architecture hiding, and steps toward floating-point proofs."
+  },
+  {
+   "id": "https://anthropic.com/conjectures",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Anthropic",
+   "tag": "AI",
+   "title": "Introducing Claude Conjectures",
+   "link": "https://www.anthropic.com/conjectures",
+   "published": "2026-12-17T00:00:00+00:00",
+   "comments": "",
+   "summary": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them."
+  },
+  {
+   "id": "https://openai.com/index/chatgpt-financial-services-updates",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "OpenAI",
+   "tag": "AI",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00+00:00",
+   "comments": "",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+   "id": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Pragmatic Engineer",
+   "tag": "Dev",
+   "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+   "link": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+   "published": "2026-12-22T15:35:03+00:00",
+   "comments": "",
+   "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals"
+  },
+  {
+   "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Google DeepMind",
+   "tag": "AI",
+   "title": "Bringing real-time security oversight to AI agents",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22T14:02:46+00:00",
+   "comments": "",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "published": "2026-12-22T23:58:27+00:00",
+   "comments": "",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.…"
+  },
+  {
+   "id": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "GitHub Blog",
+   "tag": "Dev",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "published": "2026-12-22T16:00:00+00:00",
+   "comments": "",
+   "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/ai-code-review",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+   "link": "https://www.infoq.com/news/2026/12/ai-code-review/",
+   "published": "2026-12-22T14:14:00+00:00",
+   "comments": "",
+   "summary": "Anthropic redesigned code review after pull request volume surged. It built Claude Approvals, a beta policy engine that routes changes to zero, one, or two human reviewers and runs daily audits of production outcomes. By November 2026, 96 per cent of changes needed one reviewer or fewer, reverts…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "Coding agents are giving everyone decision fatigue",
+   "link": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+   "published": "2026-12-22T15:14:37+00:00",
+   "comments": "",
+   "summary": "With much of a software engineer’s time moving from writing code to structuring prompts and reviewing code, the workday is getting denser and more intense. Can AI solve the problems it's causing?"
+  },
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "published": "2026-12-22T17:20:26+00:00",
+   "comments": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/#comments",
+   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
+  },
+  {
+   "id": "https://nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Clint Eastwood Dead at 96",
+   "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "published": "2026-12-23T01:42:43+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51017091",
+   "summary": ""
+  },
+  {
+   "id": "https://benjoffe.com/fast-iso-week-date",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Fast ISO Week Date Algorithms",
+   "link": "https://www.benjoffe.com/fast-iso-week-date",
+   "published": "2026-12-23T03:05:40+00:00",
+   "comments": "https://lobste.rs/s/lixxuc/fast_iso_week_date_algorithms",
+   "summary": ""
+  },
+  {
+   "id": "https://openai.com/index/openai-safety-cases-update",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "OpenAI",
+   "tag": "AI",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22T12:00:00+00:00",
+   "comments": "",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "datasette-export-database 0.3a3",
+   "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "published": "2026-12-22T23:57:20+00:00",
+   "comments": "",
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/strands-harness-optimizer",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage",
+   "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/",
+   "published": "2026-12-22T13:00:00+00:00",
+   "comments": "",
+   "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and…"
+  },
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "published": "2026-12-21T12:00:51+00:00",
+   "comments": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/#comments",
+   "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51016411",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "published": "2026-12-23T00:28:03+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51016411",
+   "summary": ""
+  },
+  {
+   "id": "https://goliath32.com/blog/piet.html",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Executable PNGs for bare-metal Piet programs",
+   "link": "https://goliath32.com/blog/piet.html",
+   "published": "2026-12-23T03:02:59+00:00",
+   "comments": "https://lobste.rs/s/zlmtd2/executable_pngs_for_bare_metal_piet",
+   "summary": ""
+  },
+  {
+   "id": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "OpenAI",
+   "tag": "AI",
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published": "2026-12-22T00:00:00+00:00",
+   "comments": "",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "llm-anthropic 0.32",
+   "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "published": "2026-12-22T23:53:09+00:00",
+   "comments": "",
+   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/java-news-roundup-dec14-2026",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia",
+   "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/",
+   "published": "2026-12-21T18:20:00+00:00",
+   "comments": "",
+   "summary": "This week's Java roundup for December 14th, 2026, features news highlighting: the December 2026 edition of Oracle CSPUs; introducing jitNN, Eclipse Conatia and Grails Micronaut; point releases of LangChain4j CDI, Apache Grails, JNoSQL and Eclipse Store/Serializer; the second milestone release of…"
+  },
+  {
+   "id": "https://mistral.ai/pricing",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "link": "https://mistral.ai/pricing/",
+   "published": "2026-12-22T22:02:33+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51014479",
+   "summary": ""
+  },
+  {
+   "id": "https://tufalabs.ai/research/tufazip",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+   "link": "https://tufalabs.ai/research/tufazip/",
+   "published": "2026-12-22T22:25:31+00:00",
+   "comments": "https://lobste.rs/s/vvmqgf/tufazip_learning_compress_billion_bytes",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "asgi-gzip 0.4",
+   "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+   "published": "2026-12-22T23:49:26+00:00",
+   "comments": "",
+   "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/storybook-11-agent-skills",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI",
+   "link": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/",
+   "published": "2026-12-21T15:39:00+00:00",
+   "comments": "",
+   "summary": "Chromatic has released Storybook 11, which adds support for AI coding agents. It includes four agent skills, a headless CLI, stable CSF 4 type-safe stories, and improved docgen across major frameworks. A vendor benchmark reported faster tasks and fewer tokens, but results may not generalize.…"
+  },
+  {
+   "id": "https://github.com/anomalyco/blood",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "The Blood programming language",
+   "link": "https://github.com/anomalyco/blood",
+   "published": "2026-12-22T20:37:35+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51013015",
+   "summary": ""
+  },
+  {
+   "id": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+   "link": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+   "published": "2026-12-22T21:30:20+00:00",
+   "comments": "https://lobste.rs/s/ykqvgb/spritely_goblins_v0_19_0_end_end_encrypted",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Fetching and streaming user-provided URLs with safehttpx",
+   "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+   "published": "2026-12-21T04:55:00+00:00",
+   "comments": "",
+   "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery, where an attacker uses your server to proxy access to something they…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/pinterest-guardian-v2-abuse",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+   "link": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/",
+   "published": "2026-12-21T14:36:00+00:00",
+   "comments": "",
+   "summary": "Pinterest has rebuilt Guardian, its real-time abuse detection platform, replacing a monolithic architecture with independent execution paths for analytics, continuous event processing, and historical replay. Built on StarRocks, Apache Flink, and Apache Iceberg, Guardian V2 reduces indexed dataset…"
+  },
+  {
+   "id": "https://openrouter.ai/blog/announcements/verified-zdr",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "published": "2026-12-22T20:33:31+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51012951",
+   "summary": ""
+  },
+  {
+   "id": "https://libcbench.clickhouse.com",
+   "sent": "2026-12-23T03:23:29.553353+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "libcBench — benchmark for Libc string/memory functions across libcs, ISA levels and platforms",
+   "link": "https://libcbench.clickhouse.com/",
+   "published": "2026-12-22T20:42:13+00:00",
+   "comments": "https://lobste.rs/s/szohx4/libcbench_benchmark_for_libc_string",
+   "summary": ""
+  },
+  {
    "id": "https://anthropic.com/news/piloting-a-speed-limit",
    "sent": "2026-12-22T12:04:29.153086+00:00",
    "source": "Anthropic",
@@ -444,6 +818,12 @@
  "days": {
   "2026-12-22": {
    "at": "2026-12-22T12:04:29.153086+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
+  },
+  "2026-12-23": {
+   "at": "2026-12-23T03:23:29.553353+00:00",
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
