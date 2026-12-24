@@ -1,6 +1,325 @@
 {
  "articles": [
   {
+   "id": "https://anthropic.com/research/tools-for-a-golden-library",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Anthropic",
+   "tag": "AI",
+   "title": "Tools for building a golden library for all of mathematics",
+   "link": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "published": "2026-12-23T00:00:00+00:00",
+   "comments": "",
+   "summary": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians."
+  },
+  {
+   "id": "https://openai.com/index/animating-worlds",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "OpenAI",
+   "tag": "AI",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00+00:00",
+   "comments": "",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+  },
+  {
+   "id": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Pragmatic Engineer",
+   "tag": "Dev",
+   "title": "The Pragmatic Engineer in 2026",
+   "link": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+   "published": "2026-12-23T13:02:41+00:00",
+   "comments": "",
+   "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech"
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "published": "2026-12-23T23:55:15+00:00",
+   "comments": "",
+   "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with…"
+  },
+  {
+   "id": "https://latent.space/p/openai-agentic-modes",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "published": "2026-12-23T15:00:00+00:00",
+   "comments": "",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/databricks-software-factory",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+   "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+   "published": "2026-12-23T22:00:00+00:00",
+   "comments": "",
+   "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "Mind the gap: Closing the AI trust gap for developers",
+   "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+   "published": "2026-12-23T16:59:22+00:00",
+   "comments": "",
+   "summary": "Developer trust is synonymous with a willingness to deploy AI-generated code to production systems with minimal human review, as well as assurance that AI tools aren’t introducing unacceptable risks and technical debt that will burden you down the line."
+  },
+  {
+   "id": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "published": "2026-12-23T18:30:32+00:00",
+   "comments": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/#comments",
+   "summary": "Without good prompts, AI writes too many words too quickly."
+  },
+  {
+   "id": "https://technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "MIT Technology Review AI",
+   "tag": "AI",
+   "title": "See the data behind our investigation of deaths at the border",
+   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "published": "2026-12-23T17:00:00+00:00",
+   "comments": "",
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information…"
+  },
+  {
+   "id": "https://micjm.com/blog/opus-5.6-most-condescending",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "published": "2026-12-23T23:53:32+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51030873",
+   "summary": ""
+  },
+  {
+   "id": "https://werd.io/introducing-idno-2-0",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Idno 2.0: A community platform for the modern open web",
+   "link": "https://werd.io/introducing-idno-2-0/",
+   "published": "2026-12-24T02:10:27+00:00",
+   "comments": "https://lobste.rs/s/4pd2lq/idno_2_0_community_platform_for_modern",
+   "summary": ""
+  },
+  {
+   "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "OpenAI",
+   "tag": "AI",
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00+00:00",
+   "comments": "",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Quoting Boris Cherny",
+   "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "published": "2026-12-23T10:29:47+00:00",
+   "comments": "",
+   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built…"
+  },
+  {
+   "id": "https://latent.space/p/ainews-openhands-micro1",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "[AINews] The $100M market for your company's data",
+   "link": "https://latent.space/p/ainews-openhands-micro1/",
+   "published": "2026-12-23T07:44:11+00:00",
+   "comments": "",
+   "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/exact-cross-platform-apps",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+   "link": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/",
+   "published": "2026-12-23T21:00:00+00:00",
+   "comments": "",
+   "summary": "Created by the team behind the popular Expo framework for React, Exact is an \"agent native\", Rust-based framework for building cross-platform apps for iOS, Android, Linux, web, macOS, and other platforms from a single source. By Sergio De Simone"
+  },
+  {
+   "id": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+   "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+   "published": "2026-12-23T17:22:03+00:00",
+   "comments": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/#comments",
+   "summary": "Feared China crackdown on rare earths could slow chip production globally."
+  },
+  {
+   "id": "https://technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "MIT Technology Review AI",
+   "tag": "AI",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "published": "2026-12-23T17:00:00+00:00",
+   "comments": "",
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol…"
+  },
+  {
+   "id": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Paged Out Issue #10 [pdf]",
+   "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "published": "2026-12-23T20:57:30+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51028780",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "If You Give a Module a Subtype",
+   "link": "https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html",
+   "published": "2026-12-24T01:50:45+00:00",
+   "comments": "https://lobste.rs/s/xertbr/if_you_give_module_subtype",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/claude-code-playbook",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Anthropic Shifts Claude Code Best Practices From Prompt Tuning to Automated Harness Controls",
+   "link": "https://www.infoq.com/news/2026/12/claude-code-playbook/",
+   "published": "2026-12-23T12:12:00+00:00",
+   "comments": "",
+   "summary": "Anthropic's updated Claude Code guidance moves from detailed prompt writing to automated configuration, permission classification, and verification. Auto mode is now the default and uses a classifier to block risky commands. It blocked 89 percent of planted dangerous commands in a study, but it is…"
+  },
+  {
+   "id": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "US AI regulations, from principles to (a lack of) actions",
+   "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+   "published": "2026-12-23T16:01:07+00:00",
+   "comments": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/#comments",
+   "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation."
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51027707",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "link": "https://news.ycombinator.com/item?id=51027707",
+   "published": "2026-12-23T19:26:21+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51027707",
+   "summary": ""
+  },
+  {
+   "id": "https://paulox.net/2026/12/23/standing-on-the-shoulders-of-giants",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Standing on the shoulders of giants",
+   "link": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+   "published": "2026-12-24T01:45:53+00:00",
+   "comments": "https://lobste.rs/s/rcikmo/standing_on_shoulders_giants",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/presentations/operationalizing-sboms-eu-cra-compliance",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Presentation: From Chaos to Clarity: Modern SBOM Practices That Actually Work",
+   "link": "https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/",
+   "published": "2026-12-23T11:00:00+00:00",
+   "comments": "",
+   "summary": "Viktor Petersson shares strategies for operationalizing Software Bills of Materials (SBOMs) ahead of EU Cyber Resilience Act deadlines. He covers building high-quality SBOMs in CI pipelines through creation, augmentation, enrichment, and Cosign attestation, avoiding monolithic container pitfalls,…"
+  },
+  {
+   "id": "https://adriankrebs.ch/hn-lab-sentiment",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "published": "2026-12-23T17:46:50+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51026332",
+   "summary": ""
+  },
+  {
+   "id": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+   "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+   "published": "2026-12-23T21:50:56+00:00",
+   "comments": "https://lobste.rs/s/v6qqea/8_year_old_linux_kernel_flaw_gives",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
+   "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+   "published": "2026-12-23T09:00:00+00:00",
+   "comments": "",
+   "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose…"
+  },
+  {
+   "id": "https://eieio.games/shellvetica",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Shellvetica",
+   "link": "https://eieio.games/shellvetica/",
+   "published": "2026-12-23T17:13:48+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51025885",
+   "summary": ""
+  },
+  {
+   "id": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+   "sent": "2026-12-24T03:26:20.475817+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Migrating off Gmail in 14 easy steps",
+   "link": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+   "published": "2026-12-23T21:12:05+00:00",
+   "comments": "https://lobste.rs/s/xmh070/migrating_off_gmail_14_easy_steps",
+   "summary": ""
+  },
+  {
    "id": "https://anthropic.com/research/oss-scanner-dec-2026",
    "sent": "2026-12-23T03:23:29.553353+00:00",
    "source": "Anthropic",
@@ -824,6 +1143,12 @@
   },
   "2026-12-23": {
    "at": "2026-12-23T03:23:29.553353+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
+  },
+  "2026-12-24": {
+   "at": "2026-12-24T03:26:20.475817+00:00",
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
