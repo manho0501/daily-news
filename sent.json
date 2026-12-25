@@ -1,6 +1,237 @@
 {
  "articles": [
   {
+   "id": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "published": "2026-12-24T22:58:15+00:00",
+   "comments": "",
+   "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and…"
+  },
+  {
+   "id": "https://latent.space/p/greptile",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "link": "https://latent.space/p/greptile/",
+   "published": "2026-12-24T19:22:22+00:00",
+   "comments": "",
+   "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to..."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/openfrognano-4b-coding-agent",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+   "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+   "published": "2026-12-24T21:00:00+00:00",
+   "comments": "",
+   "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+   "link": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+   "published": "2026-12-24T16:20:18+00:00",
+   "comments": "",
+   "summary": "AI’s impact on software engineering continues, and more and more of that AI is packaged as agents as results from our newest pulse survey show agentic usage has almost doubled (59%) since we last asked about it in our annual Developer Survey"
+  },
+  {
+   "id": "https://technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "MIT Technology Review AI",
+   "tag": "AI",
+   "title": "AI is giving people an extreme case of future shock",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "published": "2026-12-24T10:00:00+00:00",
+   "comments": "",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than…"
+  },
+  {
+   "id": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "published": "2026-12-24T21:58:46+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51043296",
+   "summary": ""
+  },
+  {
+   "id": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Anacron was backdoored, what now",
+   "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+   "published": "2026-12-25T02:58:35+00:00",
+   "comments": "https://lobste.rs/s/gblpaf/anacron_was_backdoored_what_now",
+   "summary": ""
+  },
+  {
+   "id": "https://latent.space/p/ainews-agent-oversight",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "published": "2026-12-24T08:09:05+00:00",
+   "comments": "",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/hashicorp-terraform-ibm-concert",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+   "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/",
+   "published": "2026-12-24T12:00:00+00:00",
+   "comments": "",
+   "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "“It builds” is not “it's trustworthy”",
+   "link": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+   "published": "2026-12-23T21:59:06+00:00",
+   "comments": "",
+   "summary": ""
+  },
+  {
+   "id": "https://calif.io/research/airdrop",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "link": "https://calif.io/research/airdrop",
+   "published": "2026-12-24T21:42:31+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51043148",
+   "summary": ""
+  },
+  {
+   "id": "https://phoronix.com/news/KDE-Tokamak-Design-Style",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma - Phoronix",
+   "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+   "published": "2026-12-25T02:30:13+00:00",
+   "comments": "https://lobste.rs/s/7vpva4/new_tokamak_visual_style_shown_for_kde",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/testing-AI-systems",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Testing AI Systems: Same Techniques on a Different Landscape",
+   "link": "https://www.infoq.com/news/2026/12/testing-AI-systems/",
+   "published": "2026-12-24T11:42:00+00:00",
+   "comments": "",
+   "summary": "Testing is about looking for information to reduce uncertainty. AI adds new risks (hallucinations, biases, non-determinism), but risk-based testing remains the same. Teams can shift from single-run pass/fail to statistical thresholds, add drift monitoring via large-scale evaluations, and test the…"
+  },
+  {
+   "id": "https://openwall.com/lists/oss-security/2026/12/24/12",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "published": "2026-12-24T19:48:05+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51041924",
+   "summary": ""
+  },
+  {
+   "id": "https://ziglang.org/devlog/2026?2026-12-24",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "New Floating Point Parsing/Formatting Implementation",
+   "link": "https://ziglang.org/devlog/2026/?2026-12-24",
+   "published": "2026-12-24T23:47:34+00:00",
+   "comments": "https://lobste.rs/s/qigwbm/new_floating_point_parsing_formatting",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/articles/architecture-trends-2026",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+   "link": "https://www.infoq.com/articles/architecture-trends-2026/",
+   "published": "2026-12-24T11:00:00+00:00",
+   "comments": "",
+   "summary": "InfoQ's 2026 Architecture and Design Trends Report finds AI dominating the Innovators and Early Adopters categories. Key topics include AI gateways, harness engineering, continuous AI evaluation, AI software factories, and agent interoperability protocols (MCP, A2A). Mature topics like serverless…"
+  },
+  {
+   "id": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+   "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+   "published": "2026-12-24T17:05:01+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51040075",
+   "summary": ""
+  },
+  {
+   "id": "https://arjunbajaj.com/roc-is-sans-io",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Roc is sans-io",
+   "link": "https://arjunbajaj.com/roc-is-sans-io/",
+   "published": "2026-12-24T23:17:34+00:00",
+   "comments": "https://lobste.rs/s/dwk7u1/roc_is_sans_io",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/microsoft-winapp-cli-09",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Microsoft Ships WinApp CLI 0.9 with DevTools and Hot Reload for Microsoft.UI.Reactor",
+   "link": "https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/",
+   "published": "2026-12-24T09:46:00+00:00",
+   "comments": "",
+   "summary": "Microsoft has released WinApp CLI 0.9.0, the Windows App Development CLI, which remains in public preview. The release adds experimental DevTools, Hot Reload, and render profiling for Microsoft.UI.Reactor, a winapp ask command that searches WinUI samples and Microsoft Learn, AAC audio capture in UI…"
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51039205",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Tell HN: Merry Christmas",
+   "link": "https://news.ycombinator.com/item?id=51039205",
+   "published": "2026-12-24T15:58:26+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51039205",
+   "summary": ""
+  },
+  {
+   "id": "https://abhi.now/blog/an-eink-keychain-thing",
+   "sent": "2026-12-25T03:12:19.717451+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "I Got an E-Ink Keychain Thing",
+   "link": "https://abhi.now/blog/an-eink-keychain-thing/",
+   "published": "2026-12-24T22:47:48+00:00",
+   "comments": "https://lobste.rs/s/tb7z1m/i_got_e_ink_keychain_thing",
+   "summary": ""
+  },
+  {
    "id": "https://anthropic.com/research/tools-for-a-golden-library",
    "sent": "2026-12-24T03:26:20.475817+00:00",
    "source": "Anthropic",
@@ -1149,6 +1380,12 @@
   },
   "2026-12-24": {
    "at": "2026-12-24T03:26:20.475817+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
+  },
+  "2026-12-25": {
+   "at": "2026-12-25T03:12:19.717451+00:00",
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
