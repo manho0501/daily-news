@@ -1,6 +1,204 @@
 {
  "articles": [
   {
+   "id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Pelican brass band Christmas carols",
+   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "published": "2026-12-25T15:45:33+00:00",
+   "comments": "",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude"
+  },
+  {
+   "id": "https://infoq.com/presentations/prioritizing-technical-debt-business-case",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Presentation: All Tech Debt is NOT Created Equal",
+   "link": "https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/",
+   "published": "2026-12-25T11:00:00+00:00",
+   "comments": "",
+   "summary": "Joy Ebertz explains how senior engineers and architects can prioritize technical debt without striving for costly perfection. She walks through six key evaluation questions, and shows how to translate technical trade-offs into dollar-based business cases for leadership, and explores how AI-generated…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "AI is becoming a second brain at the expense of your first one",
+   "link": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+   "published": "2026-12-25T15:00:00+00:00",
+   "comments": "",
+   "summary": "The risk isn’t just that we’ll get lazy and become lousy at critical thinking; the risk is that we’ll outsource our judgement and lose the ability to make qualitative, moral, and interpersonal judgments altogether."
+  },
+  {
+   "id": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "published": "2026-12-25T19:58:31+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51053188",
+   "summary": ""
+  },
+  {
+   "id": "https://youtube.com/watch?v=GLnhonvVacE",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Dev Mystery Hunt",
+   "link": "https://www.youtube.com/watch?v=GLnhonvVacE",
+   "published": "2026-12-25T18:02:55+00:00",
+   "comments": "https://lobste.rs/s/psr9vz/dev_mystery_hunt",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "published": "2026-12-25T11:31:54+00:00",
+   "comments": "",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines,…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/aurora-database-cluster-groups",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
+   "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/",
+   "published": "2026-12-25T07:09:00+00:00",
+   "comments": "",
+   "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "A Markdown file isn’t a guardrail",
+   "link": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+   "published": "2026-12-25T05:40:00+00:00",
+   "comments": "",
+   "summary": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution."
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51053147",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51053147",
+   "published": "2026-12-25T19:53:20+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51053147",
+   "summary": ""
+  },
+  {
+   "id": "https://abhamra.com/blog/what-makes-a-quantum-pl",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "What makes a Quantum Programming Language?",
+   "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+   "published": "2026-12-25T17:32:22+00:00",
+   "comments": "https://lobste.rs/s/qhu8j9/what_makes_quantum_programming_language",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/java-parquet-writer",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+   "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/",
+   "published": "2026-12-25T06:06:00+00:00",
+   "comments": "",
+   "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking…"
+  },
+  {
+   "id": "https://freenet.org/about/news/freenet-1-0",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Freenet 1.0",
+   "link": "https://freenet.org/about/news/freenet-1-0/",
+   "published": "2026-12-25T18:01:56+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51052051",
+   "summary": ""
+  },
+  {
+   "id": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "What are you doing this weekend?",
+   "link": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+   "published": "2026-12-25T16:41:37+00:00",
+   "comments": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/skullet-skeleton-loader-react",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Skullet: A New Open-Source Library for Smart Skeleton States Across React, Vue, and Svelte",
+   "link": "https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/",
+   "published": "2026-12-24T07:19:00+00:00",
+   "comments": "",
+   "summary": "Skullet is an open-source library by Lochie Axon that generates skeleton loading states automatically. It measures content rendered unseen, using sample data, and traces a matching placeholder. It supports React, Vue, Svelte and vanilla JavaScript. It is at version 0.0.3, so the API may change, and…"
+  },
+  {
+   "id": "https://docs.inference.coop",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Inference Cooperative",
+   "link": "https://docs.inference.coop/",
+   "published": "2026-12-25T15:49:54+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51050669",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "The Grug Brained AI-Developer: An LLM appendix",
+   "link": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "published": "2026-12-25T15:10:08+00:00",
+   "comments": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+   "summary": ""
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51050528",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "published": "2026-12-25T15:34:21+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51050528",
+   "summary": ""
+  },
+  {
+   "id": "https://tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "sent": "2026-12-26T03:06:52.713552+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
+   "link": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+   "published": "2026-12-25T15:02:41+00:00",
+   "comments": "https://lobste.rs/s/smlvwl/microsoft_bring_native_nvme_driver",
+   "summary": ""
+  },
+  {
    "id": "https://simonwillison.net/2026/Dec/24/dbshare-town",
    "sent": "2026-12-25T03:12:19.717451+00:00",
    "source": "Simon Willison",
@@ -1389,6 +1587,10 @@
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
+  },
+  "2026-12-26": {
+   "at": "2026-12-26T03:06:52.713552+00:00",
+   "problems": []
   }
  }
 }
