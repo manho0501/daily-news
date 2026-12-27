@@ -1,6 +1,204 @@
 {
  "articles": [
   {
+   "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "published": "2026-12-26T05:10:47+00:00",
+   "comments": "",
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you…"
+  },
+  {
+   "id": "https://latent.space/p/goodfire-2",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "link": "https://latent.space/p/goodfire-2/",
+   "published": "2026-12-26T23:44:20+00:00",
+   "comments": "",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b..."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/types-make-agents-no-better",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+   "link": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+   "published": "2026-12-27T00:40:00+00:00",
+   "comments": "",
+   "summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion may or may not extend beyond the studied samples, it encourages developers to contrast their assumptions regarding…"
+  },
+  {
+   "id": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published": "2026-12-26T16:19:19+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51062875",
+   "summary": ""
+  },
+  {
+   "id": "https://sic.pm/about/purpose",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "[sic] is by humans, for humans and about humans - statement of purpose",
+   "link": "https://sic.pm/about/purpose/",
+   "published": "2026-12-27T01:47:06+00:00",
+   "comments": "https://lobste.rs/s/bpgvoc/sic_is_by_humans_for_humans_about_humans",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/25/datasette-sparklines",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "datasette-sparklines 0.1",
+   "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "published": "2026-12-25T08:57:27+00:00",
+   "comments": "",
+   "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video. Tags: datasette"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/netflix-ml-inference-platform",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+   "link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+   "published": "2026-12-26T20:19:00+00:00",
+   "comments": "",
+   "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with…"
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51061881",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "link": "https://news.ycombinator.com/item?id=51061881",
+   "published": "2026-12-26T15:10:46+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51061881",
+   "summary": ""
+  },
+  {
+   "id": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "News/Merry Christmas 2026! NEVER SEEN",
+   "link": "https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN",
+   "published": "2026-12-27T01:05:41+00:00",
+   "comments": "https://lobste.rs/s/x9vmwz/news_merry_christmas_2026_never_seen",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/cloudflare-infire-rust-inference",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+   "published": "2026-12-26T10:00:00+00:00",
+   "comments": "",
+   "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it…"
+  },
+  {
+   "id": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "The bitter lesson of biology: Compute doesn’t always win",
+   "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+   "published": "2026-12-26T14:51:39+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51061657",
+   "summary": ""
+  },
+  {
+   "id": "https://cs.cmu.edu/~fp/papers/clf04.pdf",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "CLF: A Dependent Logical Framework for Concurrent Computations (2004)",
+   "link": "https://www.cs.cmu.edu/~fp/papers/clf04.pdf",
+   "published": "2026-12-26T22:02:16+00:00",
+   "comments": "https://lobste.rs/s/iwtypo/clf_dependent_logical_framework_for",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/cloudflare-radar-2026",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
+   "published": "2026-12-26T07:07:00+00:00",
+   "comments": "",
+   "summary": "Cloudflare's 2026 Radar Year in Review reports that bots made up about 60% of HTML requests on its network. Automated requests rose 94% from January to November, while human requests rose 27%. Post-quantum encryption covered 73% of human HTTPS connections. Of 137 outages, 102 stemmed from power…"
+  },
+  {
+   "id": "https://namios.dev",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Simpler, Faster, Alternative to Nix",
+   "link": "https://namios.dev/",
+   "published": "2026-12-26T13:08:10+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51060641",
+   "summary": ""
+  },
+  {
+   "id": "https://media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
+   "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "published": "2026-12-26T19:56:57+00:00",
+   "comments": "https://lobste.rs/s/siyepb/filling_arbitrary_shapes_with_non",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/aws-ebs-adaptive-volumes",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes",
+   "link": "https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/",
+   "published": "2026-12-26T05:09:00+00:00",
+   "comments": "",
+   "summary": "AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which charge based on the actual data stored rather than provisioned capacity, reducing storage costs for underutilized volumes. Multi-AZ volumes synchronously replicate data across two Availability Zones,…"
+  },
+  {
+   "id": "https://science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "link": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "published": "2026-12-26T06:21:09+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51058031",
+   "summary": ""
+  },
+  {
+   "id": "https://stevekrouse.com/fabric",
+   "sent": "2026-12-27T02:39:38.150652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "A protocol for malleable software",
+   "link": "https://stevekrouse.com/fabric",
+   "published": "2026-12-26T19:28:34+00:00",
+   "comments": "https://lobste.rs/s/qfjprq/protocol_for_malleable_software",
+   "summary": ""
+  },
+  {
    "id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
    "sent": "2026-12-26T03:06:52.713552+00:00",
    "source": "Simon Willison",
@@ -1590,6 +1788,10 @@
   },
   "2026-12-26": {
    "at": "2026-12-26T03:06:52.713552+00:00",
+   "problems": []
+  },
+  "2026-12-27": {
+   "at": "2026-12-27T02:39:38.150652+00:00",
    "problems": []
   }
  }
