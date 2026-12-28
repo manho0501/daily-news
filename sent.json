@@ -1,6 +1,193 @@
 {
  "articles": [
   {
+   "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Google DeepMind",
+   "tag": "AI",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50:31+00:00",
+   "comments": "",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Publishing Git repos with a static site generator",
+   "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "published": "2026-12-27T12:25:25+00:00",
+   "comments": "",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file served over HTTP.…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/android-cli-skills-updates",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+   "link": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/",
+   "published": "2026-12-27T19:00:00+00:00",
+   "comments": "",
+   "summary": "Google has expanded the Android CLI and the Android skills repository to enhance AI-assisted Android development across the whole development lifecycle, from UI implementation and testing to debugging, performance analysis, security, and Google Play compliance. By Sergio De Simone"
+  },
+  {
+   "id": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "AI debt insurance cost surges to record level",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published": "2026-12-27T19:28:49+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51077249",
+   "summary": ""
+  },
+  {
+   "id": "https://assets.kad8.com/vistara_camera_ready.pdf",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Vistara: Making CXL Real",
+   "link": "https://assets.kad8.com/vistara_camera_ready.pdf",
+   "published": "2026-12-27T21:23:09+00:00",
+   "comments": "https://lobste.rs/s/5zcxj3/vistara_making_cxl_real",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "published": "2026-12-27T11:54:04+00:00",
+   "comments": "",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/bend-formal-autoresearch-loops",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
+   "link": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/",
+   "published": "2026-12-27T11:18:00+00:00",
+   "comments": "",
+   "summary": "Victor Taelin, a functional programming researcher, presented Bend 2 at the SF Lean Meetup. Bend 2 is a Python-like language with automatic parallelism that compiles straight to native machine code or GPU kernels with minimal engineering effort, e.g., no threads, locks, mutexes, CUDA, Metal…"
+  },
+  {
+   "id": "https://sciencedaily.com/releases/2026/12/261220230524.htm",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "published": "2026-12-27T18:46:34+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51076855",
+   "summary": ""
+  },
+  {
+   "id": "https://dither-lang.netlify.app",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Dither Programming Language",
+   "link": "https://dither-lang.netlify.app/",
+   "published": "2026-12-27T21:14:02+00:00",
+   "comments": "https://lobste.rs/s/8skmvv/dither_programming_language",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "published": "2026-12-27T10:05:56+00:00",
+   "comments": "",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off:…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/claude-local-machine",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Do You Know What Claude Installs on Your Local Machine While You’re Not Looking?",
+   "link": "https://www.infoq.com/news/2026/12/claude-local-machine/",
+   "published": "2026-12-27T06:06:00+00:00",
+   "comments": "",
+   "summary": "Giorgio Natili's audit of Claude Desktop on macOS found 23.6 GB of local data, including a 19 GB Ubuntu virtual machine used by Cowork mode. Only about 318 MB was user work. Deleting the VM's root image only triggers a rebuild. Natili recommends extracting session outputs and configurations before…"
+  },
+  {
+   "id": "https://chunkofcoal.com/posts/gpu-json",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "link": "http://chunkofcoal.com/posts/gpu-json/",
+   "published": "2026-12-27T16:51:00+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51075712",
+   "summary": ""
+  },
+  {
+   "id": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+   "link": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/",
+   "published": "2026-12-27T18:10:59+00:00",
+   "comments": "https://lobste.rs/s/0cdj7u/multimedia_patents_mpeg_1_mpeg_2_mpeg_4",
+   "summary": ""
+  },
+  {
+   "id": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "published": "2026-12-27T15:05:27+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51074580",
+   "summary": ""
+  },
+  {
+   "id": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "ARMing Java: digging into an obscure hardware JVM",
+   "link": "https://fractalfir.github.io/generated_html/jazelle.html",
+   "published": "2026-12-27T18:09:04+00:00",
+   "comments": "https://lobste.rs/s/vbndef/arming_java_digging_into_obscure",
+   "summary": ""
+  },
+  {
+   "id": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Pulling up the ladder, locking down the future",
+   "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "published": "2026-12-27T15:02:38+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51074546",
+   "summary": ""
+  },
+  {
+   "id": "https://orlp.net/blog/spooky-false-sharing",
+   "sent": "2026-12-28T02:54:44.608652+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Spooky False Sharing at a Distance",
+   "link": "https://orlp.net/blog/spooky-false-sharing/",
+   "published": "2026-12-27T17:05:54+00:00",
+   "comments": "https://lobste.rs/s/nqpiju/spooky_false_sharing_at_distance",
+   "summary": ""
+  },
+  {
    "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
    "sent": "2026-12-27T02:39:38.150652+00:00",
    "source": "Simon Willison",
@@ -1793,6 +1980,12 @@
   "2026-12-27": {
    "at": "2026-12-27T02:39:38.150652+00:00",
    "problems": []
+  },
+  "2026-12-28": {
+   "at": "2026-12-28T02:54:44.608652+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
   }
  }
 }
