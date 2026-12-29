@@ -1,6 +1,215 @@
 {
  "articles": [
   {
+   "id": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "GitHub Blog",
+   "tag": "Dev",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "published": "2026-12-28T16:00:00+00:00",
+   "comments": "",
+   "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on…"
+  },
+  {
+   "id": "https://latent.space/p/ai-media-2026",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "link": "https://latent.space/p/ai-media-2026/",
+   "published": "2026-12-28T15:00:00+00:00",
+   "comments": "",
+   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/java-news-roundup-dec21-2026",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+   "link": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
+   "published": "2026-12-28T19:00:00+00:00",
+   "comments": "",
+   "summary": "This week's Java roundup for December 21st, 2026, features news highlighting: the GA release of Apache TomEE 11; point releases of Hardwood and Multik; maintenance releases of Micronaut and Keycloak; the first release candidate of Jakarta Agentic AI 1.0; milestone releases of GlassFish 9.0 and…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+   "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+   "published": "2026-12-28T15:00:00+00:00",
+   "comments": "",
+   "summary": "Learn how to protect MCP servers from unauthorized access and how authentication of MCP clients to MCP servers works."
+  },
+  {
+   "id": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "2026 was the year that AI changed security forever",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "published": "2026-12-28T13:00:38+00:00",
+   "comments": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/#comments",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens."
+  },
+  {
+   "id": "https://stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "The recovery of the Morris Worm's original source code, after 38 years",
+   "link": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+   "published": "2026-12-28T22:13:22+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51095312",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.magnolia-ca.eu/signer",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Using Merkle trees as a final line of defense (and a challenge!)",
+   "link": "https://blog.magnolia-ca.eu/signer/",
+   "published": "2026-12-29T02:09:25+00:00",
+   "comments": "https://lobste.rs/s/qr10vj/using_merkle_trees_as_final_line_defense",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/grab-merchant-data-resilience",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+   "link": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/",
+   "published": "2026-12-28T14:08:00+00:00",
+   "comments": "",
+   "summary": "Grab redesigned its Merchant Data Service to contain cache failures using admission control, workload isolation, circuit breakers, traffic controls, and client-side caching to protect critical reads and limit cascading failures. By Leela Kumili"
+  },
+  {
+   "id": "https://github.com/LayoutXML/Umber-Finch-check",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "published": "2026-12-28T20:36:56+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51093851",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.janestreet.com/effective-ml-revisited",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Effective ML Revisited (2011)",
+   "link": "https://blog.janestreet.com/effective-ml-revisited/",
+   "published": "2026-12-29T01:42:21+00:00",
+   "comments": "https://lobste.rs/s/rpiohy/effective_ml_revisited_2011",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/uber-failover-testing",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+   "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/",
+   "published": "2026-12-28T12:00:00+00:00",
+   "comments": "",
+   "summary": "Uber has developed a way to continuously test whether its production services can survive regional failovers, using live traffic rather than relying solely on large-scale disaster recovery exercises or simulated workloads. By Craig Risi"
+  },
+  {
+   "id": "https://de-claude.net",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Time to DeClaude",
+   "link": "https://de-claude.net/",
+   "published": "2026-12-28T20:36:07+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51093837",
+   "summary": ""
+  },
+  {
+   "id": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+   "published": "2026-12-29T01:08:58+00:00",
+   "comments": "https://lobste.rs/s/my0gqz/linux_man_pages_are_no_longer_maintained",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/design-AI-interaction",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Designing AI Interaction to Foster Creativity and Help People Engage with Each Other",
+   "link": "https://www.infoq.com/news/2026/12/design-AI-interaction/",
+   "published": "2026-12-28T11:39:00+00:00",
+   "comments": "",
+   "summary": "Conversational AI is shifting design from capturing attention to fostering attachment. Teams can study how people adapt to emotionally responsive products and explore how an AI interaction can help people engage with their own creativity and with each other, rather than with the chatbot itself. By…"
+  },
+  {
+   "id": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "published": "2026-12-28T20:16:25+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51093501",
+   "summary": ""
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.17672",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "link": "https://arxiv.org/abs/2612.17672",
+   "published": "2026-12-29T00:19:08+00:00",
+   "comments": "https://lobste.rs/s/046wo4/reflex_verifying_real_world_distributed",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/articles/java-trends-report-2026",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Article: InfoQ Java Trends Report 2026",
+   "link": "https://www.infoq.com/articles/java-trends-report-2026/",
+   "published": "2026-12-28T11:00:00+00:00",
+   "comments": "",
+   "summary": "This report summarizes how the InfoQ Java editorial team and several Java Champions currently see the adoption of technology and emerging trends within the Java and JVM space in 2026. We focus on Java the language, as well as related languages like Kotlin and Scala, the Java Virtual Machine (JVM),…"
+  },
+  {
+   "id": "https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "The Mind of a DeepSeek Engineer",
+   "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "published": "2026-12-28T19:51:59+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51093131",
+   "summary": ""
+  },
+  {
+   "id": "https://liljedue.dk/blog/maximum-subarray-sum-2",
+   "sent": "2026-12-29T04:41:38.707800+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "From Sequential to Parallel Maximum Subarray Sum 2: Electric Boogaloo",
+   "link": "https://liljedue.dk/blog/maximum-subarray-sum-2/",
+   "published": "2026-12-28T20:23:17+00:00",
+   "comments": "https://lobste.rs/s/ispedv/from_sequential_parallel_maximum",
+   "summary": ""
+  },
+  {
    "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
    "sent": "2026-12-28T02:54:44.608652+00:00",
    "source": "Google DeepMind",
@@ -1983,6 +2192,12 @@
   },
   "2026-12-28": {
    "at": "2026-12-28T02:54:44.608652+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
+  },
+  "2026-12-29": {
+   "at": "2026-12-29T04:41:38.707800+00:00",
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
