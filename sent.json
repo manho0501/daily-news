@@ -1,6 +1,259 @@
 {
  "articles": [
   {
+   "id": "https://simonwillison.net/2026/Dec/30/jarvis",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Jarvis",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "published": "2026-12-30T01:28:11+00:00",
+   "comments": "",
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai, openai, 3d-printing, ai, llms"
+  },
+  {
+   "id": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "GitHub Blog",
+   "tag": "Dev",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "published": "2026-12-29T16:00:00+00:00",
+   "comments": "",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub…"
+  },
+  {
+   "id": "https://latent.space/p/dailygram",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "link": "https://latent.space/p/dailygram/",
+   "published": "2026-12-29T21:57:06+00:00",
+   "comments": "",
+   "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui..."
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/future-engineering-org",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "QCon AI New York 2026: The Future of the Engineering Org",
+   "link": "https://www.infoq.com/news/2026/12/future-engineering-org/",
+   "published": "2026-12-29T18:06:00+00:00",
+   "comments": "",
+   "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "The results of the 2026 Developer Survey are here!",
+   "link": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+   "published": "2026-12-29T15:00:00+00:00",
+   "comments": "",
+   "summary": "Below, we’ll highlight some of the results we found interesting about what's going in the life of technologists, their technologies, AI usage, and more."
+  },
+  {
+   "id": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:33:38+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51111927",
+   "summary": ""
+  },
+  {
+   "id": "https://boppreh.com/strings",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "String operations are evil (2025)",
+   "link": "https://boppreh.com/strings",
+   "published": "2026-12-30T03:20:37+00:00",
+   "comments": "https://lobste.rs/s/jyoe2x/string_operations_are_evil_2025",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Quoting Amos Wenger",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "published": "2026-12-30T01:19:23+00:00",
+   "comments": "",
+   "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency.…"
+  },
+  {
+   "id": "https://latent.space/p/ainews-declaude",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+   "link": "https://latent.space/p/ainews-declaude/",
+   "published": "2026-12-29T06:27:20+00:00",
+   "comments": "",
+   "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic."
+  },
+  {
+   "id": "https://infoq.com/articles/feeding-enterprise-knowledge-rag-systems",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+   "link": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/",
+   "published": "2026-12-29T11:00:00+00:00",
+   "comments": "",
+   "summary": "This article presents a pipeline that turns enterprise Confluence content into an interlinked Markdown corpus for human search and retrieval-augmented generation. It details graph-aware crawling, ADF conversion, link rewriting, and incremental synchronization, followed by SQLite-based chunking and…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "What about Bob? The coding agent with governance baked in",
+   "link": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+   "published": "2026-12-29T05:40:00+00:00",
+   "comments": "",
+   "summary": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one."
+  },
+  {
+   "id": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Why is everyone making the same game?",
+   "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "published": "2026-12-29T22:09:08+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51110905",
+   "summary": ""
+  },
+  {
+   "id": "https://jbkempf.com/blog/2026/multimedia-patents-dolby",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Multimedia patents: Dolby Audio. AC-3, E-AC-3, MLP and TrueHD",
+   "link": "https://jbkempf.com/blog/2026/multimedia-patents-dolby/",
+   "published": "2026-12-30T02:23:47+00:00",
+   "comments": "https://lobste.rs/s/n6ozqc/multimedia_patents_dolby_audio_ac_3_e_ac_3",
+   "summary": ""
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Datasette video advent calendar retrospective",
+   "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "published": "2026-12-29T20:24:35+00:00",
+   "comments": "",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.…"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/lightpanda-1-zig-browser",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+   "link": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/",
+   "published": "2026-12-29T06:03:00+00:00",
+   "comments": "",
+   "summary": "Lightpanda 1.0, a headless browser engine written in Zig, ends two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, but protocol support is incomplete, so…"
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51109767",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Ask HN: Best short but information dense books?",
+   "link": "https://news.ycombinator.com/item?id=51109767",
+   "published": "2026-12-29T20:50:58+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51109767",
+   "summary": ""
+  },
+  {
+   "id": "https://latch.starlightnet.work",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Latch",
+   "link": "https://latch.starlightnet.work/",
+   "published": "2026-12-30T01:35:53+00:00",
+   "comments": "https://lobste.rs/s/m1g6ps/latch",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/podcasts/java-trends-report-2026",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+   "link": "https://www.infoq.com/podcasts/java-trends-report-2026/",
+   "published": "2026-12-28T11:00:00+00:00",
+   "comments": "",
+   "summary": "In this episode, Holly Cummins, Senior Technical Staff Member at IBM, sat down with podcast host Michael Redlich to discuss the key trends in the Java ecosystem for 2026. Topics discussed included the release of Quarkus 4.0, the impact of AI in software development and IT jobs, post-quantum…"
+  },
+  {
+   "id": "https://openwall.com/lists/oss-security/2026/12/29/9",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "published": "2026-12-29T20:17:47+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51109304",
+   "summary": ""
+  },
+  {
+   "id": "https://matthewsanabria.com/posts/leaving-github-personally",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "I'm Leaving GitHub, Personally",
+   "link": "https://matthewsanabria.com/posts/leaving-github-personally/",
+   "published": "2026-12-30T01:32:46+00:00",
+   "comments": "https://lobste.rs/s/yyyevd/i_m_leaving_github_personally",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/lean-code-verification",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+   "link": "https://www.infoq.com/news/2026/12/lean-code-verification/",
+   "published": "2026-12-28T06:06:00+00:00",
+   "comments": "",
+   "summary": "Levent Alpöge reports using Anthropic's Claude to produce a Lean-verified proof of the Riemann Hypothesis and its generalised form, and released only the machine-checkable formalisation. The case shows how formal verification can check complex AI-assisted work, as in AWS's Cedar. Verification…"
+  },
+  {
+   "id": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "published": "2026-12-29T20:01:30+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51109070",
+   "summary": ""
+  },
+  {
+   "id": "https://kpdyer.com/publications/dualcoll.pdf",
+   "sent": "2026-12-30T03:34:16.901228+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "link": "https://kpdyer.com/publications/dualcoll.pdf",
+   "published": "2026-12-29T22:27:32+00:00",
+   "comments": "https://lobste.rs/s/6sndty/first_collisions_for_md5_sha_1_md5_sha_0",
+   "summary": ""
+  },
+  {
    "id": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
    "sent": "2026-12-29T04:41:38.707800+00:00",
    "source": "GitHub Blog",
@@ -2198,6 +2451,12 @@
   },
   "2026-12-29": {
    "at": "2026-12-29T04:41:38.707800+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
+  },
+  "2026-12-30": {
+   "at": "2026-12-30T03:34:16.901228+00:00",
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
