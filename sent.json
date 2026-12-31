@@ -1,6 +1,237 @@
 {
  "articles": [
   {
+   "id": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Pragmatic Engineer",
+   "tag": "Dev",
+   "title": "Creating your own luck in the tech industry with swyx",
+   "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "published": "2026-12-30T16:11:37+00:00",
+   "comments": "",
+   "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel."
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/30/helen-toner",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "Quoting Helen Toner",
+   "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+   "published": "2026-12-30T12:44:22+00:00",
+   "comments": "",
+   "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner, responding to Google's…"
+  },
+  {
+   "id": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "GitHub Blog",
+   "tag": "Dev",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "published": "2026-12-30T16:00:00+00:00",
+   "comments": "",
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog."
+  },
+  {
+   "id": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "published": "2026-12-30T22:45:31+00:00",
+   "comments": "",
+   "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/uber-data-lake-migration",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+   "link": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/",
+   "published": "2026-12-30T17:00:00+00:00",
+   "comments": "",
+   "summary": "Uber completed a three-year migration of its 750 petabytes, on-premises Hadoop-based data lake to Google Cloud Platform, maintaining uninterrupted production operations throughout the process. A key factor in its success was operating the data lake as a hybrid environment spanning on-premises and…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "Building shared coding guidelines for AI (and people too)",
+   "link": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+   "published": "2026-12-30T15:00:00+00:00",
+   "comments": "",
+   "summary": "Coding guidelines and standards for agents need to be a little different—more explicit, demonstrative of patterns, and obvious."
+  },
+  {
+   "id": "https://reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "published": "2026-12-31T01:14:32+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51127182",
+   "summary": ""
+  },
+  {
+   "id": "https://blog.cofree.coffee/2026-12-30-multistep-machines",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Multistep Machines",
+   "link": "https://blog.cofree.coffee/2026-12-30-multistep-machines/",
+   "published": "2026-12-31T03:00:43+00:00",
+   "comments": "https://lobste.rs/s/aa6hsx/multistep_machines",
+   "summary": ""
+  },
+  {
+   "id": "https://latent.space/p/ainews-gemini-4-breach",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Latent Space",
+   "tag": "AI",
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+   "link": "https://latent.space/p/ainews-gemini-4-breach/",
+   "published": "2026-12-30T10:40:07+00:00",
+   "comments": "",
+   "summary": "December 29, 2026 — CFP closes tomorrow!"
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/agoda-rsql-filter-state",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Agoda Simplifies Complex Filter State Management with RSQL in URLs",
+   "link": "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/",
+   "published": "2026-12-30T14:49:00+00:00",
+   "comments": "",
+   "summary": "Agoda adopted RSQL-based URL state management in its internal Supply CRM to make complex filtered views shareable and bookmarkable. The approach uses a common filter expression that the frontend and backend independently parse, while application-controlled mappings and SQL parameter binding protect…"
+  },
+  {
+   "id": "https://csrc.nist.gov/projects/crypto-transitions",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "link": "https://csrc.nist.gov/projects/crypto-transitions",
+   "published": "2026-12-30T22:47:32+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51125724",
+   "summary": ""
+  },
+  {
+   "id": "https://alexalejandre.com/programming/lisp/gistish-intro",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Introduction to Hyperdimensional Computing with Gistish",
+   "link": "https://alexalejandre.com/programming/lisp/gistish-intro/",
+   "published": "2026-12-31T02:27:41+00:00",
+   "comments": "https://lobste.rs/s/lilq3f/introduction_hyperdimensional",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+   "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/",
+   "published": "2026-12-30T11:00:00+00:00",
+   "comments": "",
+   "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts…"
+  },
+  {
+   "id": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "published": "2026-12-30T22:10:02+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51125217",
+   "summary": ""
+  },
+  {
+   "id": "https://priyavr.at/blog/vlc-santa-hat",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "What's under VLC's Santa Hat?",
+   "link": "https://priyavr.at/blog/vlc-santa-hat/",
+   "published": "2026-12-31T01:31:20+00:00",
+   "comments": "https://lobste.rs/s/i7fvar/what_s_under_vlc_s_santa_hat",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/articles/swift-concurrency-stale-results-cancellation-races",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races",
+   "link": "https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/",
+   "published": "2026-12-30T09:00:00+00:00",
+   "comments": "",
+   "summary": "In this article, we will examine how to manage asynchronous state update involving shared network requests and late responses. We will explore why actor isolation and Sendable alone cannot guarantee correct UI state and how ownership and cancellation govern an operation’s lifetime, while commit…"
+  },
+  {
+   "id": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "RSS is the modern web at a more sensible pace",
+   "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "published": "2026-12-30T20:12:23+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51123718",
+   "summary": ""
+  },
+  {
+   "id": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "I just stole $960 from the lemmy.1095.me spambots",
+   "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+   "published": "2026-12-31T00:07:36+00:00",
+   "comments": "https://lobste.rs/s/qx84tq/i_just_stole_960_from_lemmy_1095_me",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/parcel-3-alpha-rust",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+   "link": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/",
+   "published": "2026-12-30T07:52:00+00:00",
+   "comments": "",
+   "summary": "Parcel 3 alpha, released in November 2026, rewrites the bundler in Rust as a single native binary without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2. It supports native plugins and a QuickJS runtime for JavaScript plugins. Scope hoisting and some features…"
+  },
+  {
+   "id": "https://lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "published": "2026-12-30T17:52:33+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51121758",
+   "summary": ""
+  },
+  {
+   "id": "https://dave.cheney.net/tinygo-m68k",
+   "sent": "2026-12-31T03:44:41.302361+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "TinyGo on a Macintosh Plus",
+   "link": "https://dave.cheney.net/tinygo-m68k/",
+   "published": "2026-12-30T23:12:33+00:00",
+   "comments": "https://lobste.rs/s/kwb0tg/tinygo_on_macintosh_plus",
+   "summary": ""
+  },
+  {
    "id": "https://simonwillison.net/2026/Dec/30/jarvis",
    "sent": "2026-12-30T03:34:16.901228+00:00",
    "source": "Simon Willison",
@@ -2457,6 +2688,12 @@
   },
   "2026-12-30": {
    "at": "2026-12-30T03:34:16.901228+00:00",
+   "problems": [
+    "Import AI (HTTP Error 403: Forbidden)"
+   ]
+  },
+  "2026-12-31": {
+   "at": "2026-12-31T03:44:41.302361+00:00",
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
