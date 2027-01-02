@@ -1,6 +1,204 @@
 {
  "articles": [
   {
+   "id": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Simon Willison",
+   "tag": "AI",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "published": "2027-01-01T23:58:18+00:00",
+   "comments": "",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI…"
+  },
+  {
+   "id": "https://infoq.com/news/2027/01/malicious-skills-infostealer",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+   "link": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/",
+   "published": "2027-01-01T08:08:00+00:00",
+   "comments": "",
+   "summary": "JFrog researchers found LeaderboardCoup, a campaign that pushed about 10,000 malicious skills up the skills.sh rankings by exploiting how packages are indexed and ranked. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "No Dumb Questions: What is an MCP server and why do I care?",
+   "link": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+   "published": "2027-01-01T15:00:00+00:00",
+   "comments": "",
+   "summary": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter."
+  },
+  {
+   "id": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Ars Technica AI",
+   "tag": "AI",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "published": "2027-01-01T12:00:59+00:00",
+   "comments": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/#comments",
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
+  },
+  {
+   "id": "https://arxiv.org/abs/2612.49265",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "link": "https://arxiv.org/abs/2612.49265",
+   "published": "2027-01-01T20:54:03+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51152038",
+   "summary": ""
+  },
+  {
+   "id": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "The synthesis of algorithmic systems (1966)",
+   "link": "https://dl.acm.org/doi/10.1145/1283920.1283921",
+   "published": "2027-01-02T00:23:53+00:00",
+   "comments": "https://lobste.rs/s/q122zg/synthesis_algorithmic_systems_1966",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/articles/performance-testing-platform-self-service",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Article: Building a Self-Service Performance Testing Platform",
+   "link": "https://www.infoq.com/articles/performance-testing-platform-self-service/",
+   "published": "2026-12-31T09:00:00+00:00",
+   "comments": "",
+   "summary": "A performance engineering team for a high-load messaging backend moved from five manual test runs per quarter to more than 200 automated runs. The team stabilized environments, automated reporting and deployment, stored baselines, and added AI-assisted analysis that matched manual review in over…"
+  },
+  {
+   "id": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Stack Overflow Blog",
+   "tag": "Dev",
+   "title": "Engineering coffee orders over GraphQL",
+   "link": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+   "published": "2027-01-01T05:40:00+00:00",
+   "comments": "",
+   "summary": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity."
+  },
+  {
+   "id": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "published": "2027-01-01T20:14:16+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51151577",
+   "summary": ""
+  },
+  {
+   "id": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "A Lean introduction to dependent types",
+   "link": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+   "published": "2027-01-01T21:08:58+00:00",
+   "comments": "https://lobste.rs/s/qnnvqr/lean_introduction_dependent_types",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/mooncrack-credential-stealing",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+   "link": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/",
+   "published": "2026-12-31T07:07:00+00:00",
+   "comments": "",
+   "summary": "Symantec reported \"Mooncrack,\" a campaign against LiteLLM proxies and MCP tool interfaces, observed on one honeypot from a single IP. The actor attempted credential spraying, SSRF to AWS metadata, and SQL injection. No payloads executed or credentials left. Recommended controls include removing…"
+  },
+  {
+   "id": "https://news.ycombinator.com/item?id=51150413",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "link": "https://news.ycombinator.com/item?id=51150413",
+   "published": "2027-01-01T18:48:35+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51150413",
+   "summary": ""
+  },
+  {
+   "id": "https://postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "pg_statement_rollback v1.7 has been released",
+   "link": "https://www.postgresql.org/about/news/pg_statement_rollback-v17-has-been-released-3509/",
+   "published": "2027-01-01T20:22:54+00:00",
+   "comments": "https://lobste.rs/s/kffs8c/pg_statement_rollback_v1_7_has_been",
+   "summary": ""
+  },
+  {
+   "id": "https://infoq.com/news/2026/12/nuxt-4-7-mcp",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "InfoQ",
+   "tag": "Dev",
+   "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+   "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+   "published": "2026-12-31T07:06:00+00:00",
+   "comments": "",
+   "summary": "Nuxt 4.7 adds experimental Nitro v3 support, enabled by installing the nitro package, along with experimental WebMCP tools for in-browser AI agents and Standard Schema validation for runtime config. It changes route rule matching, improves SSR speed and reduces server output size, and patches three…"
+  },
+  {
+   "id": "https://microsoft.github.io/TRELLIS.3",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "TRELLIS.3",
+   "link": "https://microsoft.github.io/TRELLIS.3/",
+   "published": "2027-01-01T17:06:58+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51148915",
+   "summary": ""
+  },
+  {
+   "id": "https://explainextended.com/2025/12/31/happy-new-year-17",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Lisp interpreter in SQL",
+   "link": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+   "published": "2027-01-01T18:54:41+00:00",
+   "comments": "https://lobste.rs/s/zautck/lisp_interpreter_sql",
+   "summary": ""
+  },
+  {
+   "id": "https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Hacker News",
+   "tag": "Dev",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "published": "2027-01-01T16:38:30+00:00",
+   "comments": "https://news.ycombinator.com/item?id=51148557",
+   "summary": ""
+  },
+  {
+   "id": "https://paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai",
+   "sent": "2027-01-02T03:32:08.368383+00:00",
+   "source": "Lobsters",
+   "tag": "Dev",
+   "title": "Doing more with less in the age of AI",
+   "link": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+   "published": "2027-01-01T18:20:05+00:00",
+   "comments": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai",
+   "summary": ""
+  },
+  {
    "id": "https://simonwillison.net/2027/Jan/1/ben-collins",
    "sent": "2027-01-01T03:50:39.145808+00:00",
    "source": "Simon Willison",
@@ -2945,6 +3143,10 @@
    "problems": [
     "Import AI (HTTP Error 403: Forbidden)"
    ]
+  },
+  "2027-01-02": {
+   "at": "2027-01-02T03:32:08.368383+00:00",
+   "problems": []
   }
  }
 }
